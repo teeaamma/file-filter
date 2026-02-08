@@ -98,7 +98,7 @@ java -jar util.jar [опции] <входные файлы>
 
 ## Примеры входных файлов
 
-**Файл input1.txt**
+**Файл input.txt**
 ```
 Lorem ipsum dolor sit amet
 45
@@ -120,11 +120,11 @@ Long
 
 ### Пример 1 - краткая статистика, префикс
 ```
-java -cp out com.shift.filefilter.Main -s -p pref_ input1.txt input2.txt
+java -cp out com.shift.filefilter.Main -s -p pref_ input.txt input2.txt
 ```
 или через JAR:
 ```
-java -jar util.jar -s -p pref_ input1.txt input2.txt
+java -jar util.jar -s -p pref_ input.txt input2.txt
 ```
 
 **pref_integers.txt**
@@ -160,11 +160,11 @@ Long
 
 ### Пример 2 - полная статистика, заданный путь для результатов
 ```
-java -cp out com.shift.filefilter.Main -f -o ./results input1.txt input2.txt
+java -cp out com.shift.filefilter.Main -f -o ./results input.txt input2.txt
 ```
 или через JAR:
 ```
-java -jar util.jar -f -o ./results input1.txt input2.txt
+java -jar util.jar -f -o ./results input.txt input2.txt
 ```
 
 **./results/integers.txt**
